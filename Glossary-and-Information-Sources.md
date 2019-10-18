@@ -27,8 +27,11 @@ A **FriendMoodList** is a list of a user's friends' mood events.
 # Information Sources
 
 **Daylio**
+
 https://play.google.com/store/apps/details?id=net.daylio&hl=en
 **Moodnotes**
+
 https://moodnotes.thriveport.com/
+
 **Card Diary**
 https://carddiary.me/
