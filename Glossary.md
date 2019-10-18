@@ -1,4 +1,4 @@
-# This is the initial explanation of some terminologies of the project
+#This is the initial explanation of some terminologies of the project
 
 **__MoodEvent__**: Contains a Mood object, and some other attributes relate to that mood such as date, time, location, photo...etc. The specific mood type will be denoted in the Mood object, and that is how we distinguish Mood class and MoodEvent class.
 
