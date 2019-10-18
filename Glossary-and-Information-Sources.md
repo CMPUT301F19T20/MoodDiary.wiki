@@ -32,5 +32,5 @@ A **FriendMoodList** is a list of a user's friends' mood events.
 
 **Card Diary** https://carddiary.me/
 
-**Uneed* https://www.uneed.com/index.html
+**Uneed** https://www.uneed.com/index.html
 
