@@ -25,3 +25,6 @@ A **MoodList** is a list of moodEvent object belonging to a specific user.
 
 A **FriendMoodList** is a list of a user's friends' mood events.
 # Information Sources
+
+**Daylio**
+https://play.google.com/store/apps/details?id=net.daylio&hl=en
