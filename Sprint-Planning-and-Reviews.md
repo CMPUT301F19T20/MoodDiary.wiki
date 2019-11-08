@@ -20,7 +20,7 @@
 ### Peiran Yu:
     US 01.02.01 Consistent icon and color
     US 03.01.01 Profile with a unique username and login functionality
-    Design and implement almost all activity layout
+    Design and implement activity layout
 
 ### Xinman Liu:
     US 02.01.01 Add texture explanation
