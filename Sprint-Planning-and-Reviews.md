@@ -1,20 +1,14 @@
 # Planning:
-On Week 10.14: Finish Part 2, Start coding
-
-On Week 10.21: Finish User Story 01
-
-On Week 10.28: Finish User Story 02 and 03
-
-On Week 11.04: Finish User Story 04 and review code
+* On Week 10.14: Finish Part 2, Start coding
+* On Week 10.21: Finish User Story 01
+* On Week 10.28: Finish User Story 02 and 03
+* On Week 11.04: Finish User Story 04 and review code
 
 # Actual Progress:
-On Week 10.14: Finish Part 2, write some basic classes for the project
-
-On Week 10.21: Finish basic functionality of User Story 01, part of the User Story 02 and have a draft on User Story 03
-
-On Week 10.28: Finish design the UI for activities, User Story 02, User Story 03 and Prepare to add map functionality
-
-On Week 11.04: Finish User Story 04, most part of User Story 06. Ready to implement sending request functionality.
+* On Week 10.14: Finish Part 2, write some basic classes for the project
+* On Week 10.21: Finish basic functionality of User Story 01, part of the User Story 02 and have a draft on User Story 03
+* On Week 10.28: Finish design the UI for activities, User Story 02, User Story 03 and Prepare to add map functionality
+* On Week 11.04: Finish User Story 04, most part of User Story 06. Ready to implement sending request functionality.
 
 # Job Assign:
 ## Jiahui Wang: 
