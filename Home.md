@@ -5,3 +5,4 @@ MoodDiary is a project for CMPUT301. The objective is to design and implement a 
 
 ## Project Contents
 [Project Part 2](https://github.com/CMPUT301F19T20/MoodDiary/wiki/Project-Part-2)
+[Project Part 3](https://github.com/CMPUT301F19T20/MoodDiary/wiki/Project-Part-3)
