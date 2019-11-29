@@ -23,6 +23,9 @@ the detail of Extra Feature could be found in Product Backlog
 ### Xinman Liu:
     US 05.02.01 grant others follow request
     Extra Feature: Login with password
+    Extra Feature: Follow back
+    Extra Feature: Log out
+    Extra Feature: Delete Friends
 
 ### Tianyu Lang:
     Testing software with his Android Cell Phone
@@ -32,5 +35,5 @@ the detail of Extra Feature could be found in Product Backlog
     Update UML classes
 
 ### Chenge Liu:
-    Helping Xinman Liu on grant others follow request
+    Helping Xinman Liu on granting others follow request
     Update test cases
