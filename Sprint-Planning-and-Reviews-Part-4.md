@@ -26,6 +26,7 @@ the detail of Extra Feature could be found in Product Backlog
     Extra Feature: Follow back
     Extra Feature: Log out
     Extra Feature: Delete Friends
+    Extra Feature: Multi-filter
 
 ### Tianyu Lang:
     Testing software with his Android Cell Phone
