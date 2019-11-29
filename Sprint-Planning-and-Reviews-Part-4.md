@@ -30,6 +30,7 @@ the detail of Extra Feature could be found in Product Backlog
 
 ### Tianyu Lang:
     Testing software with his Android Cell Phone
+    Update Javadoc
 
 ### Yanquan Chen:
     US 06.03.01 see a map of other's mood event
@@ -38,3 +39,4 @@ the detail of Extra Feature could be found in Product Backlog
 ### Chenge Liu:
     Helping Xinman Liu on granting others follow request
     Update test cases
+    Update UML classes
